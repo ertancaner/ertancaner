@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-header-banner.png" alt="Ertan Caner Eskici - Software Developer" width="100%" />
+  <img src="github-header-banner.png" alt="Ertan Caner Eskici" width="100%" />
 </p>
 
 <p align="center">
@@ -43,7 +43,9 @@ My interests span building modern web and mobile applications, designing backend
 ### 📱 Mobile Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=reactnative,expo" alt="Mobile Technologies" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/EAS_Build-4630EB?style=for-the-badge&logo=expo&logoColor=white" alt="EAS Build" />
 </p>
 
 ### ⚙️ Backend & Database
@@ -74,11 +76,33 @@ Burp Suite · Nmap · Wireshark · OWASP ZAP · Metasploit · OpenVAS · Tcpdump
 
 ## 🚀 Featured Projects
 
-### 🕌 Ezan & Namaz Rehberi
+### 🕌 Ezan Vakti & Namaz Rehberi
 
-A cross-platform mobile application providing prayer times and Qibla direction features.
+A mobile application providing prayer times and Qibla direction features.
+
+<p align="left">
+  <a href="https://play.google.com/store/apps/details?id=com.futuritydev.ezanvenamazrehberi">
+    <img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
+  </a>
+  <a href="https://apps.apple.com/tr/app/ezan-vakti-ve-namaz-rehberi/id6760466827?l=tr">
+    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Download on the App Store" />
+  </a>
+</p>
 
 **Technologies:** React Native · Expo · TypeScript
+
+### 📿 Esmaül Hüsna & Zikir Rehberi
+
+A mobile application dedicated to the 99 beautiful names of Allah and dhikr (remembrance), designed to provide an accessible spiritual companion.
+
+<p align="left">
+  <a href="https://play.google.com/store/apps/details?id=com.ertaneskici.esmaul99">
+    <img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
+  </a>
+  <a href="https://apps.apple.com/tr/app/esma%C3%BCl-h%C3%BCsna-zikir-rehberi/id6760704252?l=tr">
+    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Download on the App Store" />
+  </a>
+</p>
 
 ### 💪 Stay Fit
 
@@ -123,24 +147,20 @@ Building modern web applications and full-stack solutions with contemporary fron
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://ertancanereskici.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" />
+  <a href="https://futuritydev.com/" target="_blank">
+    <img src="https://img.shields.io/badge/FuturityDev-Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="FuturityDev Website" />
   </a>
-
   <a href="https://www.linkedin.com/in/ertan-caner-eskici-79298320a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-
   <a href="https://www.instagram.com/ertancanereskici" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-
   <a href="mailto:ertanccaner@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-
   <a href="https://medium.com/@ertanccaner" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+    <img src="https://img.shields.io/badge/Medium-Read-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
   </a>
 </p>
 
