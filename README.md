@@ -1,16 +1,20 @@
-&#x20;\<p align="center">
-&#x20; \<img src="github-header-banner.png" alt="Ertan Caner Eskici - Software Developer" width="100%" />
-\</p>
+<p align="center">
+  <img src="github-header-banner.png" alt="Ertan Caner Eskici - Software Developer" width="100%" />
+</p>
 
-\<p align="center">   \<a href="[https://github.com/ertancaner](https://github.com/ertancaner)">     \<img src="[https://komarev.com/ghpvc/?username=ertancaner&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=ertancaner\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/ertancaner">
+    <img src="https://komarev.com/ghpvc/?username=ertancaner&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  </a>
+</p>
 
-\<h1 align="center">Hi, I'm Ertan Caner Eskici 👋\</h1>
+<h1 align="center">Hi, I'm Ertan Caner Eskici 👋</h1>
 
-\<h3 align="center">   Software Developer | IT Operations | Cybersecurity \</h3>
+<h3 align="center">Software Developer | IT Operations | Cybersecurity</h3>
 
-\<p align="center">
-&#x20; Building applications, exploring infrastructure, and creating secure digital solutions.
-\</p>
+<p align="center">
+  Building applications, exploring infrastructure, and creating secure digital solutions.
+</p>
 
 ---
 
@@ -18,12 +22,11 @@
 
 I'm a Computer Engineering graduate with a background in IT operations, cybersecurity, and software development.
 
-My interests span across building modern web and mobile applications, designing backend systems, and understanding the infrastructure and security behind them.
+My interests span building modern web and mobile applications, designing backend systems, and understanding the infrastructure and security behind them.
 
 - 🎓 Computer Engineering graduate.
 - 💻 Developing web and cross-platform mobile applications.
 - 🛡️ Background in cybersecurity, network engineering, and vulnerability assessment.
-- ☁️ Currently expanding my knowledge of AWS and Cloud Security.
 - 🏗️ Interested in software architecture, backend development, and automation.
 - 🚀 Always learning, experimenting, and building.
 
@@ -33,33 +36,35 @@ My interests span across building modern web and mobile applications, designing 
 
 ### 🌐 Frontend Development
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend Technologies" />
+</p>
 
 ### 📱 Mobile Development
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=reactnative,expo](https://skillicons.dev/icons?i=reactnative,expo)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=reactnative,expo" alt="Mobile Technologies" />
+</p>
 
 ### ⚙️ Backend & Database
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,firebase,nodejs](https://skillicons.dev/icons?i=postgres,firebase,nodejs)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,firebase,nodejs" alt="Backend and Database Technologies" />
+</p>
 
 **Technologies:** PostgreSQL · SQL · Firebase · REST APIs
 
-### ☁️ DevOps, Cloud & Infrastructure
+### ☁️ DevOps & Infrastructure
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,github](https://skillicons.dev/icons?i=aws,docker,linux,nginx,git,github)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github" alt="DevOps Technologies" />
+</p>
 
 ### 🔐 Cybersecurity & Networking
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=kali,bash](https://skillicons.dev/icons?i=kali,bash)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kali,bash" alt="Cybersecurity Technologies" />
+</p>
 
 **Tools & Technologies**
 
@@ -95,7 +100,6 @@ Building modern web applications and full-stack solutions with contemporary fron
 
 ## 🎯 Current Focus
 
-- ☁️ AWS Cloud Security
 - 🏗️ Scalable Backend Architecture
 - 🔐 Secure Software Development
 - 📱 Cross-platform Mobile Development
@@ -105,34 +109,43 @@ Building modern web applications and full-stack solutions with contemporary fron
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=ertancaner&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=ertancaner\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=ertancaner&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=ertancaner\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ertancaner&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ertancaner&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=ertancaner&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=ertancaner\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img width="60%" src="https://streak-stats.demolab.com?user=ertancaner&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://ertancanereskici.vercel.app](https://ertancanereskici.vercel.app)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white](https://img.shields.io/badge/Website-000000?style=for-the-badge\&logo=About.me\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/ertan-caner-eskici-79298320a/](https://www.linkedin.com/in/ertan-caner-eskici-79298320a/)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/ertancanereskici](https://www.instagram.com/ertancanereskici)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:ertanccaner\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://medium.com/@ertanccaner](https://medium.com/@ertanccaner)" target="\_blank">
-&#x20;   \<img src="[https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white](https://img.shields.io/badge/Medium-12100E?style=for-the-badge\&logo=medium\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://ertancanereskici.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/ertan-caner-eskici-79298320a/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="https://www.instagram.com/ertancanereskici" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+
+  <a href="mailto:ertanccaner@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+  <a href="https://medium.com/@ertanccaner" target="_blank">
+    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Always learning, always building."\</i>
-\</p>
+<p align="center">
+  <i>"Always learning, always building."</i>
+</p>
