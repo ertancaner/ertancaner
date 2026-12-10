@@ -74,7 +74,7 @@ Burp Suite · Nmap · Wireshark · OWASP ZAP · Metasploit · OpenVAS · Tcpdump
 
 ---
 
-## 🚀 Featured Projects
+## 📱 Mobile Applications
 
 ### 🕌 Ezan Vakti & Namaz Rehberi
 
@@ -82,10 +82,10 @@ A mobile application providing prayer times and Qibla direction features.
 
 <p align="left">
   <a href="https://play.google.com/store/apps/details?id=com.futuritydev.ezanvenamazrehberi">
-    <img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
+    <img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" />
   </a>
   <a href="https://apps.apple.com/tr/app/ezan-vakti-ve-namaz-rehberi/id6760466827?l=tr">
-    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Download on the App Store" />
+    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store" />
   </a>
 </p>
 
@@ -93,32 +93,55 @@ A mobile application providing prayer times and Qibla direction features.
 
 ### 📿 Esmaül Hüsna & Zikir Rehberi
 
-A mobile application dedicated to the 99 beautiful names of Allah and dhikr (remembrance), designed to provide an accessible spiritual companion.
+A mobile application dedicated to the 99 beautiful names of Allah and dhikr (remembrance), designed as an accessible spiritual companion.
 
 <p align="left">
   <a href="https://play.google.com/store/apps/details?id=com.ertaneskici.esmaul99">
-    <img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Get it on Google Play" />
+    <img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" />
   </a>
   <a href="https://apps.apple.com/tr/app/esma%C3%BCl-h%C3%BCsna-zikir-rehberi/id6760704252?l=tr">
-    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Download on the App Store" />
+    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store" />
   </a>
 </p>
 
-### 💪 Stay Fit
+### 🌙 Absürt Rüya Tabirleri
 
-A fitness application project focused on mobile development and user experience.
+A mobile application exploring dream interpretations with an absurd and entertaining approach.
 
-### ⛏️ Mine Simulator
+<p align="left">
+  <a href="https://apps.apple.com/tr/app/abs%C3%BCrt-r%C3%BCya-tabirleri/id6777845539?l=tr">
+    <img src="https://img.shields.io/badge/App_Store-Download-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store" />
+  </a>
+</p>
+
+---
+
+## 🌐 Web Projects
+
+A collection of websites and digital experiences I've developed.
+
+| Project | Website |
+|:---|:---|
+| Kadriye Yaman | [kadriyeyaman.com](http://kadriyeyaman.com/) |
+| FuturityDev | [futuritydev.com](https://futuritydev.com/) |
+| Attaleia Psikoloji | [attaleiapsikoloji.com](https://attaleiapsikoloji.com/) |
+| Bilmef | [bilmef.com](https://bilmef.com/) |
+| Mefpack | [mefpack.com](https://mefpack.com/) |
+| Raos Boutique | [raosboutique.com](https://raosboutique.com/) |
+
+---
+
+## ⛏️ Other Projects
+
+### Mine Simulator
 
 A simulation game project focused on economic systems, game mechanics, database design, and system architecture.
 
 **Focus:** Game Systems · Economy Design · Backend Architecture
 
-### 🌐 Web Development Projects
+### Stay Fit
 
-Building modern web applications and full-stack solutions with contemporary frontend and backend technologies.
-
-**Technologies:** Next.js · React · TypeScript · PostgreSQL
+A fitness application project focused on mobile development and user experience.
 
 ---
 
@@ -148,7 +171,7 @@ Building modern web applications and full-stack solutions with contemporary fron
 
 <p align="left">
   <a href="https://futuritydev.com/" target="_blank">
-    <img src="https://img.shields.io/badge/FuturityDev-Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="FuturityDev Website" />
+    <img src="https://img.shields.io/badge/FuturityDev-Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="FuturityDev" />
   </a>
   <a href="https://www.linkedin.com/in/ertan-caner-eskici-79298320a/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
